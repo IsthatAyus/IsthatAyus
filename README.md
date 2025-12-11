@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Ayush Shrestha</h1>
-<h3 align="center">A passionate software engineer from Nepal.</h3>
+<h3 align="center">A passionate cloud DevSecOps Engineer from Nepal.</h3>
 
-- 🔭 I’m currently working on [Edulink](isthatayus.github.io/Edulink/)
+- 🔭 Currently working on Note Management System 
 
-- 🌱 I’m currently learning **Go and AWS**
+- 🌱 I’m currently learning **Laravel**
 
-- 👯 I’m looking to collaborate on **Cloud Projects**
+- 👯 I’m looking to collaborate on **Cloud and DevOps projects**
 
-- 💬 Ask me about **HTML5, CSS3, JavaScript, Java, C, React, Go, AWS**
+- 💬 Ask me about **HTML5, CSS3, JavaScript, Java, C, React, Go, AWS, Figma, Docker, Kubernetes, Nginx, CU/CD**
 
 - 📫 How to reach me **shresthaayush465@gmail.com**
 
