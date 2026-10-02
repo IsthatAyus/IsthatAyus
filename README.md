@@ -10,6 +10,8 @@
 - 💬 Ask me about **HTML5, CSS3, JavaScript, Java, C, React, Go, AWS, Figma, Docker, Kubernetes, Nginx, CU/CD**
 
 - 📫 How to reach me **shresthaayush465@gmail.com**
+  
+- This is my website: https://ayushshrestha004.com.np/
 
 - ⚡ Fun fact **I am battling AI.**
 
