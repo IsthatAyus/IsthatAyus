@@ -1,27 +1,125 @@
-<h1 align="center">Hi 👋, I'm Ayush Shrestha</h1>
-<h3 align="center">A passionate cloud DevSecOps Engineer from Nepal.</h3>
+<!-- ═══════════════ HEADER (3D wave banner) ═══════════════ -->
+<div align="center">
 
-- 🔭 Currently working on Note Management System 
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Ayush%20Shrestha&fontSize=70&fontColor=ffffff&fontAlignY=40&desc=Cloud%20%7C%20DevSecOps%20%7C%20Full-Stack&descAlignY=62&descSize=22&animation=twinkling" width="100%" alt="header" />
 
-- 🌱 I’m currently learning **Laravel**
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Ayush+from+Nepal+%F0%9F%87%B3%EF%B8%8F;Cloud+DevSecOps+Engineer+%E2%98%81%EF%B8%8F;I+build+%26+ship+with+Docker+%2B+Kubernetes+%F0%9F%90%B3;Currently+learning+Laravel+%F0%9F%9A%80;Battling+AI%2C+one+commit+at+a+time+%F0%9F%A4%96" alt="Typing SVG" />
+</a>
 
-- 👯 I’m looking to collaborate on **Cloud and DevOps projects**
+<br/>
 
-- 💬 Ask me about **HTML5, CSS3, JavaScript, Java, C, React, Go, AWS, Figma, Docker, Kubernetes, Nginx, CU/CD**
+<img src="https://komarev.com/ghpvc/?username=isthatayus&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/isthatayus?style=for-the-badge&logo=github&color=2c5364" alt="followers" />
 
-- 📫 How to reach me **shresthaayush465@gmail.com**
-  
-- This is my website: https://ayushshrestha004.com.np/
+<br/><br/>
 
-- ⚡ Fun fact **I am battling AI.**
+<a href="https://ayushshrestha004.com.np/"><img src="https://img.shields.io/badge/Portfolio-ayushshrestha004.com.np-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio" /></a>
+<a href="mailto:shresthaayush465@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
+<a href="https://instagram.com/isthatayus"><img src="https://img.shields.io/badge/Instagram-isthatayus-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/ayush shrestha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ayush shrestha" height="30" width="40" /></a>
-<a href="https://instagram.com/isthatayus" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="isthatayus" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+<br/>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=isthatayus&" alt="isthatayus" /></p>
+<!-- ═══════════════ ABOUT ═══════════════ -->
+## 👨‍💻 About Me
+
+```js
+const ayush = {
+  name: "Ayush Shrestha",
+  location: "Nepal 🇳🇵",
+  role: "Cloud DevSecOps Engineer",
+  currentlyBuilding: "Note Management System 📝",
+  currentlyLearning: ["Laravel", "Cloud Security", "Kubernetes at scale"],
+  lookingToCollaborateOn: ["Cloud", "DevOps", "Open-source projects"],
+  askMeAbout: ["HTML5", "CSS3", "JavaScript", "Java", "C", "React", "Go",
+               "AWS", "Figma", "Docker", "Kubernetes", "Nginx", "CI/CD"],
+  funFact: "I am battling AI ⚔️🤖"
+};
+```
+
+<br/>
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,java,c,go,php&theme=dark" alt="languages" />
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,laravel,postgres&theme=dark" alt="frameworks" />
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,ubuntu,git,github,githubactions,prometheus,grafana&theme=dark" alt="devops" />
+
+**Design**
+
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="design" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ STATS ═══════════════ -->
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=isthatayus&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isthatayus&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=isthatayus&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=isthatayus&bg_color=0d1117&color=00d9ff&line=2c5364&point=ffffff&area=true&hide_border=true" alt="activity graph" width="95%" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ TROPHIES ═══════════════ -->
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=isthatayus&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies" />
+</div>
+
+<br/>
+
+<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
+<!--
+  To enable the snake animation:
+  1. Create the file .github/workflows/snake.yml in your isthatayus/isthatayus repo (see below)
+  2. Run the workflow once; it creates an "output" branch with the SVGs
+  3. Uncomment the block below
+-->
+<!--
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isthatayus/isthatayus/output/github-snake-dark.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/isthatayus/isthatayus/output/github-snake.svg" />
+  </picture>
+</div>
+-->
+
+<!-- ═══════════════ CONNECT ═══════════════ -->
+## 🤝 Let's Connect
+
+I'm always open to collaborating on **Cloud and DevOps projects**. Say hi, send an idea, or just talk tech!
+
+<div align="center">
+
+📫 **shresthaayush465@gmail.com**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
+
+</div>
